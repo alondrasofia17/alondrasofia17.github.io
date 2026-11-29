@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Ask the Universe</title>
+
+    <link rel="stylesheet" href="fortune.css" />
+  </head>
+
+  <body>
+    <main>
+      <h1>✧ Ask the Universe ✧</h1>
+
+      <p class="subtitle">The universe might have a message for you.</p>
+
+      <input
+        id="key"
+        type="password"
+        placeholder="Enter your OpenRouter API key"
+      />
+
+      <div id="sketch-holder"></div>
+
+      <input
+        id="question"
+        type="text"
+        placeholder="What would you like to know?"
+      />
+
+      <button id="send">Reveal my fortune</button>
+
+      <p id="output">Your fortune awaits...</p>
+
+      <p id="lucky-color"></p>
+
+      <p class="disclaimer">AI-generated fortunes for entertainment only.</p>
+
+      <section class="documentation">
+        <h2>About this project</h2>
+
+        <p>
+          An interactive creative AI application developed for IAT 806 — Lab 09.
+        </p>
+
+        <h3>Language Model</h3>
+
+        <p>
+          This application uses OpenRouter with the NVIDIA Nemotron 3.5 Super VL
+          free model. I also experimented with WebLLM using
+          Qwen2.5-1.5B-Instruct, which runs directly in the browser.
+        </p>
+        <h3>Prompt</h3>
+
+        <p id="prompt-description"></p>
+
+        <h3>Reflection</h3>
+
+        <p id="reflection">
+          I found it interesting how the language model's response could be used
+          to modify a visual element in p5.js, rather than simply generating
+          text. What surprised me when testing WebLLM was that it associated the
+          description of a cute girl with blonde hair and blue eyes, without
+          these characteristics being specified in the input. Compared to
+          OpenRouter, I found it interesting that WebLLM could generate
+          responses directly in my browser without requiring an API key.
+        </p>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.3/lib/p5.min.js"></script>
+
+    <script src="openrouter.js"></script>
+    <!-- <script src="ollama.js"></script> -->
+    <!-- <script type="module" src="webllm.js"></script> -->
+
+    <script src="fortune.js"></script>
+  </body>
+</html>
