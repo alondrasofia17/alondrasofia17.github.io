@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Beyond the Prompt</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
+
+    <style>
+      body {
+        background-color: #f5f2ed;
+        color: #222222;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin: 0;
+        padding: 30px;
+      }
+
+      h1 {
+        font-size: 42px;
+        margin-bottom: 10px;
+      }
+
+      h2 {
+        font-size: 20px;
+        font-weight: normal;
+      }
+
+      p {
+        max-width: 700px;
+        margin: 20px auto;
+        line-height: 1.6;
+      }
+
+      canvas {
+        display: block;
+        margin: auto;
+        border-radius: 12px;
+      }
+
+      a {
+        color: #555555;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Beyond the Prompt</h1>
+
+    <h2>Can you recognize a culture, or just its stereotypes?</h2>
+
+    <p>
+      An interactive game exploring human biases, algorithmic biases, cultural
+      similarities, and AI hallucinations through AI-generated images of the
+      Global South.
+    </p>
+
+    <div id="sketch-holder"></div>
+
+    <p>IAT 806 — Final Project | Working Prototype</p>
+
+    <a
+      href="https://github.com/alondrasofia17/alondrasofia17.github.io/tree/main/projects/iat-806/final-project"
+    >
+      View source code on GitHub
+    </a>
+
+    <script src="ImageTile.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
