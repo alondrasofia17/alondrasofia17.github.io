@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Lab 10 — Designing for Change</title>
+
+    <link rel="stylesheet" href="../../../style.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.11/lib/p5.min.js"></script>
+  </head>
+
+  <body>
+    <header>
+      <a class="site-name" href="../../../index.html">Alondra Guerra</a>
+
+      <nav>
+        <a href="../../../index.html">Home</a>
+        <a href="../../index.html">Projects</a>
+      </nav>
+    </header>
+
+    <main>
+      <p><a href="../index.html">← IAT 806</a></p>
+
+      <h1>Lab 10 — Designing for Change</h1>
+
+      <p class="tagline">
+        An interactive animation exploring creature states and personalities.
+      </p>
+
+      <h2>My Sketch</h2>
+
+      <div id="sketch-holder"></div>
+
+      <h2>How It Works</h2>
+
+      <h3>Sleeping — State</h3>
+
+      <p>
+        I added a new sleeping state. The creatures randomly fall asleep while
+        wandering, turn purple and stop moving. When the mouse gets close to
+        them, they wake up and return to their original state.
+      </p>
+
+      <h3>Orbiter — Personality</h3>
+
+      <p>
+        I created a new personality called Orbiter. These pink creatures move in
+        circles around the mouse instead of chasing it directly. This behaviour
+        was added through a new class that extends Personality.
+      </p>
+
+      <h3>How to Interact</h3>
+
+      <p>
+        Move your mouse around the canvas to interact with the creatures and
+        wake up the sleeping ones. Click near them to scare them away.
+      </p>
+    </main>
+
+    <footer>Alondra Guerra · IAT 806</footer>
+
+    <script src="personalities.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
